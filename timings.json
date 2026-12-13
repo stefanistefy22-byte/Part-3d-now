@@ -1,0 +1,733 @@
+{
+ "fps": 30,
+ "durationInSeconds": 69.93,
+ "durationInFrames": 2098,
+ "words": [
+  {
+   "word": "DI",
+   "startFrame": 0,
+   "endFrame": 7,
+   "emphasis": false
+  },
+  {
+   "word": "KOTA",
+   "startFrame": 7,
+   "endFrame": 22,
+   "emphasis": false
+  },
+  {
+   "word": "INI...",
+   "startFrame": 22,
+   "endFrame": 32,
+   "emphasis": false
+  },
+  {
+   "word": "SEMUA",
+   "startFrame": 40,
+   "endFrame": 50,
+   "emphasis": false
+  },
+  {
+   "word": "ORANG",
+   "startFrame": 50,
+   "endFrame": 59,
+   "emphasis": false
+  },
+  {
+   "word": "PUNYA",
+   "startFrame": 59,
+   "endFrame": 69,
+   "emphasis": false
+  },
+  {
+   "word": "NAMA",
+   "startFrame": 69,
+   "endFrame": 77,
+   "emphasis": false
+  },
+  {
+   "word": "PANGGILAN.",
+   "startFrame": 77,
+   "endFrame": 94,
+   "emphasis": false
+  },
+  {
+   "word": "ADA",
+   "startFrame": 109,
+   "endFrame": 118,
+   "emphasis": false
+  },
+  {
+   "word": "BANG",
+   "startFrame": 118,
+   "endFrame": 129,
+   "emphasis": false
+  },
+  {
+   "word": "JAGO.",
+   "startFrame": 129,
+   "endFrame": 141,
+   "emphasis": false
+  },
+  {
+   "word": "ADA",
+   "startFrame": 150,
+   "endFrame": 156,
+   "emphasis": false
+  },
+  {
+   "word": "MBAK",
+   "startFrame": 156,
+   "endFrame": 164,
+   "emphasis": false
+  },
+  {
+   "word": "CANTIK.",
+   "startFrame": 164,
+   "endFrame": 176,
+   "emphasis": false
+  },
+  {
+   "word": "ADA",
+   "startFrame": 192,
+   "endFrame": 200,
+   "emphasis": false
+  },
+  {
+   "word": "MAS",
+   "startFrame": 200,
+   "endFrame": 207,
+   "emphasis": false
+  },
+  {
+   "word": "BRO.",
+   "startFrame": 207,
+   "endFrame": 215,
+   "emphasis": false
+  },
+  {
+   "word": "DAN",
+   "startFrame": 231,
+   "endFrame": 240,
+   "emphasis": false
+  },
+  {
+   "word": "GUE...",
+   "startFrame": 240,
+   "endFrame": 249,
+   "emphasis": false
+  },
+  {
+   "word": "SI",
+   "startFrame": 260,
+   "endFrame": 265,
+   "emphasis": false
+  },
+  {
+   "word": "KUNING.",
+   "startFrame": 265,
+   "endFrame": 281,
+   "emphasis": false
+  },
+  {
+   "word": "PAGI",
+   "startFrame": 302,
+   "endFrame": 310,
+   "emphasis": false
+  },
+  {
+   "word": "ITU",
+   "startFrame": 310,
+   "endFrame": 317,
+   "emphasis": false
+  },
+  {
+   "word": "SEMUANYA",
+   "startFrame": 317,
+   "endFrame": 334,
+   "emphasis": false
+  },
+  {
+   "word": "NORMAL...",
+   "startFrame": 334,
+   "endFrame": 347,
+   "emphasis": false
+  },
+  {
+   "word": "SAMPAI",
+   "startFrame": 357,
+   "endFrame": 372,
+   "emphasis": false
+  },
+  {
+   "word": "JAM",
+   "startFrame": 372,
+   "endFrame": 379,
+   "emphasis": false
+  },
+  {
+   "word": "DELAPAN",
+   "startFrame": 379,
+   "endFrame": 397,
+   "emphasis": false
+  },
+  {
+   "word": "TEPAT.",
+   "startFrame": 397,
+   "endFrame": 409,
+   "emphasis": false
+  },
+  {
+   "word": "TIING!",
+   "startFrame": 441,
+   "endFrame": 462,
+   "emphasis": true
+  },
+  {
+   "word": "TIBA-TIBA...",
+   "startFrame": 496,
+   "endFrame": 518,
+   "emphasis": false
+  },
+  {
+   "word": "SEMUA",
+   "startFrame": 527,
+   "endFrame": 538,
+   "emphasis": false
+  },
+  {
+   "word": "NAMA",
+   "startFrame": 538,
+   "endFrame": 547,
+   "emphasis": false
+  },
+  {
+   "word": "PANGGILAN",
+   "startFrame": 547,
+   "endFrame": 566,
+   "emphasis": false
+  },
+  {
+   "word": "HILANG.",
+   "startFrame": 566,
+   "endFrame": 579,
+   "emphasis": true
+  },
+  {
+   "word": "TUKANG",
+   "startFrame": 618,
+   "endFrame": 628,
+   "emphasis": false
+  },
+  {
+   "word": "ROTI",
+   "startFrame": 628,
+   "endFrame": 634,
+   "emphasis": false
+  },
+  {
+   "word": "TERIAK,",
+   "startFrame": 634,
+   "endFrame": 644,
+   "emphasis": false
+  },
+  {
+   "word": "\"BANG",
+   "startFrame": 657,
+   "endFrame": 666,
+   "emphasis": false
+  },
+  {
+   "word": "JAGO,",
+   "startFrame": 666,
+   "endFrame": 675,
+   "emphasis": false
+  },
+  {
+   "word": "ROTINYA!\"...",
+   "startFrame": 680,
+   "endFrame": 696,
+   "emphasis": false
+  },
+  {
+   "word": "NGGAK",
+   "startFrame": 742,
+   "endFrame": 750,
+   "emphasis": false
+  },
+  {
+   "word": "ADA",
+   "startFrame": 750,
+   "endFrame": 755,
+   "emphasis": false
+  },
+  {
+   "word": "YANG",
+   "startFrame": 755,
+   "endFrame": 761,
+   "emphasis": false
+  },
+  {
+   "word": "NENGOK.",
+   "startFrame": 761,
+   "endFrame": 770,
+   "emphasis": false
+  },
+  {
+   "word": "SOALNYA",
+   "startFrame": 786,
+   "endFrame": 804,
+   "emphasis": false
+  },
+  {
+   "word": "NAMA",
+   "startFrame": 804,
+   "endFrame": 815,
+   "emphasis": false
+  },
+  {
+   "word": "ASLI",
+   "startFrame": 815,
+   "endFrame": 825,
+   "emphasis": false
+  },
+  {
+   "word": "BANG",
+   "startFrame": 825,
+   "endFrame": 836,
+   "emphasis": false
+  },
+  {
+   "word": "JAGO",
+   "startFrame": 836,
+   "endFrame": 847,
+   "emphasis": false
+  },
+  {
+   "word": "ITU...",
+   "startFrame": 847,
+   "endFrame": 855,
+   "emphasis": false
+  },
+  {
+   "word": "SUTARMIDJAN",
+   "startFrame": 862,
+   "endFrame": 890,
+   "emphasis": false
+  },
+  {
+   "word": "WIRASENTANA",
+   "startFrame": 890,
+   "endFrame": 919,
+   "emphasis": false
+  },
+  {
+   "word": "KUSUMAWARDHANA.",
+   "startFrame": 923,
+   "endFrame": 952,
+   "emphasis": false
+  },
+  {
+   "word": "SATU",
+   "startFrame": 994,
+   "endFrame": 1000,
+   "emphasis": false
+  },
+  {
+   "word": "ORANG",
+   "startFrame": 1000,
+   "endFrame": 1008,
+   "emphasis": false
+  },
+  {
+   "word": "TERIAK,",
+   "startFrame": 1008,
+   "endFrame": 1018,
+   "emphasis": false
+  },
+  {
+   "word": "\"HEI,",
+   "startFrame": 1030,
+   "endFrame": 1037,
+   "emphasis": false
+  },
+  {
+   "word": "KAMU!\"...",
+   "startFrame": 1041,
+   "endFrame": 1049,
+   "emphasis": false
+  },
+  {
+   "word": "LIMA",
+   "startFrame": 1064,
+   "endFrame": 1072,
+   "emphasis": false
+  },
+  {
+   "word": "BELAS",
+   "startFrame": 1072,
+   "endFrame": 1082,
+   "emphasis": false
+  },
+  {
+   "word": "ORANG",
+   "startFrame": 1082,
+   "endFrame": 1092,
+   "emphasis": false
+  },
+  {
+   "word": "NENGOK.",
+   "startFrame": 1092,
+   "endFrame": 1105,
+   "emphasis": false
+  },
+  {
+   "word": "HUSS!",
+   "startFrame": 1119,
+   "endFrame": 1132,
+   "emphasis": true
+  },
+  {
+   "word": "MBAK",
+   "startFrame": 1166,
+   "endFrame": 1175,
+   "emphasis": false
+  },
+  {
+   "word": "CANTIK",
+   "startFrame": 1175,
+   "endFrame": 1188,
+   "emphasis": false
+  },
+  {
+   "word": "LUPA",
+   "startFrame": 1188,
+   "endFrame": 1197,
+   "emphasis": false
+  },
+  {
+   "word": "DIA",
+   "startFrame": 1197,
+   "endFrame": 1203,
+   "emphasis": false
+  },
+  {
+   "word": "SIAPA.",
+   "startFrame": 1203,
+   "endFrame": 1214,
+   "emphasis": false
+  },
+  {
+   "word": "MAS",
+   "startFrame": 1227,
+   "endFrame": 1233,
+   "emphasis": false
+  },
+  {
+   "word": "BRO",
+   "startFrame": 1233,
+   "endFrame": 1239,
+   "emphasis": false
+  },
+  {
+   "word": "NANGIS",
+   "startFrame": 1239,
+   "endFrame": 1252,
+   "emphasis": false
+  },
+  {
+   "word": "DI",
+   "startFrame": 1252,
+   "endFrame": 1256,
+   "emphasis": false
+  },
+  {
+   "word": "TENGAH",
+   "startFrame": 1256,
+   "endFrame": 1268,
+   "emphasis": false
+  },
+  {
+   "word": "JALAN.",
+   "startFrame": 1268,
+   "endFrame": 1279,
+   "emphasis": false
+  },
+  {
+   "word": "GUE",
+   "startFrame": 1293,
+   "endFrame": 1300,
+   "emphasis": false
+  },
+  {
+   "word": "LARI",
+   "startFrame": 1300,
+   "endFrame": 1308,
+   "emphasis": false
+  },
+  {
+   "word": "KE",
+   "startFrame": 1308,
+   "endFrame": 1313,
+   "emphasis": false
+  },
+  {
+   "word": "BALAI",
+   "startFrame": 1313,
+   "endFrame": 1323,
+   "emphasis": false
+  },
+  {
+   "word": "KOTA.",
+   "startFrame": 1323,
+   "endFrame": 1332,
+   "emphasis": false
+  },
+  {
+   "word": "DI",
+   "startFrame": 1347,
+   "endFrame": 1353,
+   "emphasis": false
+  },
+  {
+   "word": "SANA...",
+   "startFrame": 1353,
+   "endFrame": 1364,
+   "emphasis": false
+  },
+  {
+   "word": "ADA",
+   "startFrame": 1371,
+   "endFrame": 1377,
+   "emphasis": false
+  },
+  {
+   "word": "PAPAN",
+   "startFrame": 1381,
+   "endFrame": 1392,
+   "emphasis": false
+  },
+  {
+   "word": "PENGUMUMAN",
+   "startFrame": 1392,
+   "endFrame": 1412,
+   "emphasis": false
+  },
+  {
+   "word": "RAKSASA.",
+   "startFrame": 1412,
+   "endFrame": 1427,
+   "emphasis": false
+  },
+  {
+   "word": "\"MULAI",
+   "startFrame": 1467,
+   "endFrame": 1479,
+   "emphasis": true
+  },
+  {
+   "word": "HARI",
+   "startFrame": 1479,
+   "endFrame": 1489,
+   "emphasis": true
+  },
+  {
+   "word": "INI,",
+   "startFrame": 1489,
+   "endFrame": 1496,
+   "emphasis": true
+  },
+  {
+   "word": "NAMA",
+   "startFrame": 1502,
+   "endFrame": 1511,
+   "emphasis": true
+  },
+  {
+   "word": "PANGGILAN",
+   "startFrame": 1511,
+   "endFrame": 1531,
+   "emphasis": true
+  },
+  {
+   "word": "DISITA.",
+   "startFrame": 1531,
+   "endFrame": 1544,
+   "emphasis": true
+  },
+  {
+   "word": "TERTANDA...",
+   "startFrame": 1556,
+   "endFrame": 1574,
+   "emphasis": false
+  },
+  {
+   "word": "PAK",
+   "startFrame": 1581,
+   "endFrame": 1586,
+   "emphasis": false
+  },
+  {
+   "word": "LURAH.\"",
+   "startFrame": 1586,
+   "endFrame": 1594,
+   "emphasis": false
+  },
+  {
+   "word": "GUE",
+   "startFrame": 1639,
+   "endFrame": 1646,
+   "emphasis": false
+  },
+  {
+   "word": "BACA",
+   "startFrame": 1646,
+   "endFrame": 1656,
+   "emphasis": false
+  },
+  {
+   "word": "PELAN-PELAN...",
+   "startFrame": 1656,
+   "endFrame": 1681,
+   "emphasis": false
+  },
+  {
+   "word": "TERUS",
+   "startFrame": 1696,
+   "endFrame": 1706,
+   "emphasis": false
+  },
+  {
+   "word": "GUE",
+   "startFrame": 1706,
+   "endFrame": 1713,
+   "emphasis": false
+  },
+  {
+   "word": "SADAR.",
+   "startFrame": 1713,
+   "endFrame": 1723,
+   "emphasis": false
+  },
+  {
+   "word": "NAMA",
+   "startFrame": 1738,
+   "endFrame": 1746,
+   "emphasis": false
+  },
+  {
+   "word": "PANGGILAN",
+   "startFrame": 1746,
+   "endFrame": 1764,
+   "emphasis": false
+  },
+  {
+   "word": "GUE...",
+   "startFrame": 1764,
+   "endFrame": 1771,
+   "emphasis": false
+  },
+  {
+   "word": "JUGA",
+   "startFrame": 1779,
+   "endFrame": 1788,
+   "emphasis": false
+  },
+  {
+   "word": "IKUT",
+   "startFrame": 1788,
+   "endFrame": 1796,
+   "emphasis": false
+  },
+  {
+   "word": "HILANG.",
+   "startFrame": 1796,
+   "endFrame": 1809,
+   "emphasis": true
+  },
+  {
+   "word": "SEMUA",
+   "startFrame": 1850,
+   "endFrame": 1861,
+   "emphasis": false
+  },
+  {
+   "word": "ORANG",
+   "startFrame": 1861,
+   "endFrame": 1872,
+   "emphasis": false
+  },
+  {
+   "word": "MENATAP",
+   "startFrame": 1872,
+   "endFrame": 1888,
+   "emphasis": false
+  },
+  {
+   "word": "GUE.",
+   "startFrame": 1888,
+   "endFrame": 1895,
+   "emphasis": false
+  },
+  {
+   "word": "ADA",
+   "startFrame": 1910,
+   "endFrame": 1914,
+   "emphasis": false
+  },
+  {
+   "word": "YANG",
+   "startFrame": 1914,
+   "endFrame": 1920,
+   "emphasis": false
+  },
+  {
+   "word": "BISIK,",
+   "startFrame": 1920,
+   "endFrame": 1928,
+   "emphasis": false
+  },
+  {
+   "word": "\"DIA...",
+   "startFrame": 1942,
+   "endFrame": 1952,
+   "emphasis": false
+  },
+  {
+   "word": "SIAPA",
+   "startFrame": 1960,
+   "endFrame": 1971,
+   "emphasis": false
+  },
+  {
+   "word": "NAMANYA?\"",
+   "startFrame": 1971,
+   "endFrame": 1987,
+   "emphasis": false
+  },
+  {
+   "word": "DAN",
+   "startFrame": 2002,
+   "endFrame": 2011,
+   "emphasis": false
+  },
+  {
+   "word": "GUE...",
+   "startFrame": 2011,
+   "endFrame": 2020,
+   "emphasis": false
+  },
+  {
+   "word": "NGGAK",
+   "startFrame": 2032,
+   "endFrame": 2043,
+   "emphasis": false
+  },
+  {
+   "word": "TAHU.",
+   "startFrame": 2043,
+   "endFrame": 2052,
+   "emphasis": false
+  }
+ ]
+}
